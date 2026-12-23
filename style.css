@@ -9,3 +9,9 @@ h2 { font-size:1.15rem; margin-top:1.8rem; }
 a { color:var(--green); }
 .muted { color:var(--muted); font-size:.92rem; }
 .links { padding-left:1.1em; }
+header a { display:flex; align-items:center; gap:12px; color:#fff; text-decoration:none; }
+table { border-collapse:collapse; width:100%; font-size:.92rem; margin:1em 0; }
+th, td { border:1px solid #DDD; padding:6px 8px; text-align:left; vertical-align:top; }
+th { background:#EAEDEC; }
+code { background:#EAEDEC; padding:1px 4px; border-radius:4px; }
+footer { max-width:720px; margin:0 auto; padding:0 16px 40px; color:var(--muted); font-size:.9rem; }
